@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: var(--font-serif);
+  --font-sans: var(--font-sans);
+}
+
+@layer base {
+  body {
+    @apply font-serif;
+  }
+}
+
+.bg-parchment {
+  background-color: #f5f2ed;
+  background-image: url("https://www.transparenttextures.com/patterns/paper-fibers.png");
+}
+
+.airmail-border {
+  border-image: repeating-linear-gradient(45deg, #b91c1c, #b91c1c 20px, #f5f2ed 20px, #f5f2ed 40px, #1e3a8a 40px, #1e3a8a 60px, #f5f2ed 60px, #f5f2ed 80px) 20;
+  border-width: 10px;
+  border-style: solid;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.2);
+}
